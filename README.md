@@ -17,17 +17,6 @@ Developed as an academic mini-project (Outils de Travail Collaboratif - Génie L
 
 ### Admin Dashboard
 Manage services, view history, toggle visibility, and pause monitoring.
-
-### Public Status Page
-Real-time availability with 24-hour history bars.
-
-### Observability (Grafana)
-Prometheus metrics visualized in auto-provisioned Grafana dashboards.
-
-## Screenshots
-
-### Admin Dashboard
-Manage services, view history, toggle visibility, and pause monitoring.
 ![Admin Panel](assets/admin_panel.jpg)
 
 ### Public Status Page
